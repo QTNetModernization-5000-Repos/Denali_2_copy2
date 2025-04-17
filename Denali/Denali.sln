@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.13.35919.96 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Denali", "Denali.csproj", "{07DB5B5E-70AE-43BB-9B80-6682978F9606}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Denali", "AWS.Horizon.Denali.csproj", "{07DB5B5E-70AE-43BB-9B80-6682978F9606}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
